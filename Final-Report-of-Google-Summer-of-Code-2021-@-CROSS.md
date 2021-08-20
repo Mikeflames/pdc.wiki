@@ -13,6 +13,18 @@ Also used Ceph Dashboard which helps us to know the overall status of the Cluste
 ### ![image](https://user-images.githubusercontent.com/68697857/129323464-696c8724-75f6-457a-b210-19e53eee4c81.png)
 
 ***
+# Goals status 
+**S.no**|**Tasks**|**Status**
+:-----:|:-----:|:-----:
+ | | 
+1|Connecting PDC server’s write and read operations with Ceph RADOS|Completed
+2|Checkpointing PDC metadata on Ceph|Completed
+3|Developing PDC commands to operate via Ceph|Completed
+4|Manually testing PDC and LIBRADOS integration using PDC examples|Completed
+5|Regression test of PDC with LIBRADOS integration|Completed
+6|Documenting PDC integration w/ LIBRADOS APIs|Completed
+
+
 
 # Features Description : 
 ### * For pdc_server data I have stored it in regions which Consists of Batches as objects ,where each batch object is of same size.So in rados data is stored in object id's starting from object name  like : " obj_id_reg_id_batch " . 
@@ -42,7 +54,6 @@ PDC_Server_rados_read(uint64_t obj_id, void *buf, uint64_t *offset, uint64_t *si
 ***
 
 # Regression Tests performed and Description about Some of the cases : 
- 
 ### Basically in PDC there are 3 types of dimensions 1D,2D, and 3D, and based on dimension the some of the main tests related to each dimension are : 
 ### * [region_obj_map](https://github.com/Mikeflames/pdc/blob/stable/src/tests/region_obj_map.c) 
 In this test, basically, there are two main calls, one is to write the data directly in the Rados object and the other is to read the full rados object and pass it to the PDC server.
@@ -52,8 +63,24 @@ In this test, pdc_server writes the data in rados object and reads partially the
 ### * [region_obj_map_overlap](https://github.com/Mikeflames/pdc/blob/stable/src/tests/region_obj_map_overlap.c)
 This test is a complex one , where a special write condition is called when there is Overlapping in data.
 ### These are only for 1 Dimension , you can find similar tests for 2D and 3D [here](https://github.com/Mikeflames/pdc/tree/stable/src/tests)
-### For Large size objects like 1GB data is breaked into 100 mb objects stored in rados : 
-![image](https://user-images.githubusercontent.com/68697857/129504259-61a117b1-4ed0-410a-9d44-e54e30640fef.png)
 ### There are total of 100 tests which you can find [here](https://github.com/hpc-io/pdc/tree/stable/src/tests)
 
 ![image](https://user-images.githubusercontent.com/68697857/130246660-c8b81843-a2ee-4a3a-903c-90e244e05389.png)
+
+***
+
+Example : Running this command in bin directory : 
+```
+./run_test.sh ./region_obj_map
+```
+**For Large size objects like 1GB data is breaked into 100 mb objects stored in rados :**
+![image](https://user-images.githubusercontent.com/68697857/129504259-61a117b1-4ed0-410a-9d44-e54e30640fef.png)
+***
+# Special Mention to Mentors
+## In Completion of this Project there is a big hand of my Mentors which I want to thanks : 
+* **Suren Byna**
+* **Hojun Tang**
+* **Qiao Kang**
+* **Jayjeet Chakraborty**
+
+# For Detailed Documentation visit [here](https://github.com/Mikeflames/pdc_ceph_files/blob/main/report.rst)
