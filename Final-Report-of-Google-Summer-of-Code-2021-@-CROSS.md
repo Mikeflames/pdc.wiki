@@ -77,7 +77,7 @@ Example : Running this command in bin directory :
 ![image](https://user-images.githubusercontent.com/68697857/129504259-61a117b1-4ed0-410a-9d44-e54e30640fef.png)
 ***
 # Special Mention to Mentors
-## In Completion of this Project there is a big hand of my Mentors which I want to thanks,they helped me in a lot of ways to overcome the Problems which I met while working on with new skills and eventually helped me in Contributing towards this Project : 
+## In Completion of this Project there is a big hand of my Mentors which I want to thanks, they helped me in a lot of ways to overcome the Problems which I met while working on with this Project : 
 
 * **Suren Byna**
 * **Hojun Tang**
