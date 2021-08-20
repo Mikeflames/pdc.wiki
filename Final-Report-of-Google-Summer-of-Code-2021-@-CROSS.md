@@ -22,7 +22,7 @@ Also used Ceph Dashboard which helps us to know the overall status of the Cluste
 3|Developing PDC commands to operate via Ceph|Completed
 4|Manually testing PDC and LIBRADOS integration using PDC examples|Completed
 5|Regression test of PDC with LIBRADOS integration|Completed
-6|Documenting PDC integration w/ LIBRADOS APIs|Completed
+6|Documenting PDC integration w/ LIBRADOS APIs|Ongoing
 
 
 
@@ -77,13 +77,14 @@ Example : Running this command in bin directory :
 ![image](https://user-images.githubusercontent.com/68697857/129504259-61a117b1-4ed0-410a-9d44-e54e30640fef.png)
 ***
 # Special Mention to Mentors
-## In Completion of this Project there is a big hand of my Mentors which I want to thanks,they helped me in a lot of ways to overcome the Problems which I met while working on with new skills and eventually Contributing towards this Project : 
+## In Completion of this Project there is a big hand of my Mentors which I want to thanks,they helped me in a lot of ways to overcome the Problems which I met while working on with new skills and eventually helped me in Contributing towards this Project : 
+
 * **Suren Byna**
 * **Hojun Tang**
 * **Qiao Kang**
-* **Jayjeet Chakraborty**
 
 # For Detailed Documentation visit [here](https://github.com/Mikeflames/pdc_ceph_files/blob/main/report.rst)
+# Future Work 
 # Conclusion : 
 It was really an amazing experience for me to work for CROSS. Specially thank the community Initiative for exposing me to work on a real life Research Project. Thanks to the whole GSoC community to provide such an amazing environment to let me enjoy the coding for the whole summer.
 # Contact 
