@@ -87,4 +87,4 @@ Example : Running this command in bin directory :
 # Conclusion : 
 It was really an amazing experience for me to work for CROSS. Specially thank the community Initiative for exposing me to work on a real life Research Project. Thanks to the whole GSoC community to provide such an amazing environment to let me enjoy the coding for the whole summer.
 # Contact 
-**Email : [19uec076@lnmiit.ac.in](19uec076@lnmiit.ac.in)**
+* Email : **19uec076@lnmiit.ac.in**
