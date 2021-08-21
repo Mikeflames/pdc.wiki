@@ -99,6 +99,8 @@ Example : Running this command in bin directory :
 # Future Work 
 I would be happy to continue on Contributing to the PDC project and would also explore some other ongoing projects.
 # Conclusion : 
-It was really an amazing experience for me to work for CROSS. Specially thank the community Initiative for exposing me to work on a real life Research Project. Thanks to the whole GSoC community to provide such an amazing environment to let me enjoy the coding for the whole summer.
+It was really an amazing experience for me to work for CROSS. Thanking the Community Initiative for exposing me to work on a real-life Research Project.
+Also, Want to Convey Special Thanks to Jayjeet, who helped me in setting up with Cluster.
+Thanks to the whole GSoC community to provide such an amazing environment to let me enjoy the coding for the whole summer.
 # Contact 
 * Email : **19uec076@lnmiit.ac.in**
