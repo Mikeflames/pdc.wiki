@@ -1,6 +1,7 @@
 # Organization :
 # Project: Proactive Data Containers - Ceph Rados Integration
-# Description :
+# PDC
+# Abstract :
 # Goals status
 # Features Description :
 # Regression Tests performed and Description about Some of the cases :
