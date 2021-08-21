@@ -97,6 +97,7 @@ Example : Running this command in bin directory :
 
 # For Detailed Documentation visit [here](https://github.com/Mikeflames/pdc_ceph_files/blob/main/report.rst)
 # Future Work 
+I would be happy to continue on Contributing to the PDC project and would also explore some other ongoing projects.
 # Conclusion : 
 It was really an amazing experience for me to work for CROSS. Specially thank the community Initiative for exposing me to work on a real life Research Project. Thanks to the whole GSoC community to provide such an amazing environment to let me enjoy the coding for the whole summer.
 # Contact 
