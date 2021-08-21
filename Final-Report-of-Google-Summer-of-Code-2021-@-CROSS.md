@@ -10,7 +10,7 @@ Proactive Data Containers (PDC) software provides an object-centric API and a ru
 **To Learn more About PDC visit [here](https://pdc.readthedocs.io/en/latest/#)**
 
 # Abstract : 
-## The primary goal of the project was to extend PDC to store its objects in RADOS pools.PDC has pluggable storage mechanisms, and the RADOS object storage layer within Ceph is an ideal target for storing PDC objects.
+The primary goal of the project was to extend PDC to store its objects in RADOS pools.PDC has pluggable storage mechanisms, and the RADOS object storage layer within Ceph is an ideal target for storing PDC objects.
 
 
 ![image](https://user-images.githubusercontent.com/68697857/129322189-2d61555e-69bb-4004-8fec-57dab3912aa3.png)
