@@ -45,14 +45,19 @@ Also used Ceph Dashboard which helps us to know the overall status of the Cluste
 # Main Features Which I have added to the Existing Codebase of PDC, links to the file will show the Changed files with Functions :
 ### * To establish a  connection of Ceph_Rados to the PDC_Server with change in [pdc_server.c](https://github.com/hpc-io/pdc/pull/42/files#diff-877c02e3c8e3485b223030644b5c07ffbdd12bdbd3060b9aaadcd94088a03912)
 ### * To write the PDC Server data in rados objects created a Function to meet the write Calls for different test cases of PDC.
+
 ```C
 PDC_Server_rados_write(uint64_t obj_id, void *buf, uint64_t write_size, int ndim, uint64_t *offset,uint64_t *size, int o) :
 ```
+
 **This function writes the data in 'buf' to rados objects whose names are created as "obj_id_reg_id_batch."Depending on the offset and size values of the global region of PDC, it stores the data in Rados objects inside the pool.**
+
 ### * To read the data back from rados objects and pass them to the PDC Server created a Function to meet the read Calls.
+
 ```C
 PDC_Server_rados_read(uint64_t obj_id, void *buf, uint64_t *offset, uint64_t *size)
 ```
+
 **This Function reads back the data from the rados objects for the desired call depending on the offset, size, and ndim Value and finally writes the data in buf, which is passed to the PDC Server.**
 ### * To store the metadata of PDC which are different types of Key-Value Pairs have written functions to meet the calls in [pdc_server_metadata.c](https://github.com/hpc-io/pdc/pull/42/files#diff-00c3a3a57ea490bbc0ef8393749e5def1233e2cb319e758f61b0a7244075b5a4)
 ### * To store different Parameters of the global region of the PDC Server which are offset,ndim, size.object_id,region_id used Extended Attributes to rados objects with Batch 0 of that particular region .
