@@ -29,7 +29,7 @@ Also used Ceph Dashboard which helps us to know the overall status of the Cluste
 3|Developing PDC commands to operate via Ceph|Completed
 4|Manually testing PDC and LIBRADOS integration using PDC examples|Completed
 5|Regression test of PDC with LIBRADOS integration|Completed
-6|Documenting PDC integration w/ LIBRADOS APIs|Ongoing
+6|Documenting PDC integration w/ LIBRADOS APIs|Completed
 
 
 
